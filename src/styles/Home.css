@@ -1,0 +1,151 @@
+
+.home {
+  width: 100%;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 10%;
+  background: #eff6ff;
+  min-height: 380px;
+}
+
+.hero-content {
+  max-width: 550px;
+}
+
+.hero-content span {
+  color: #2563eb;
+  font-weight: bold;
+}
+
+.hero-content h1 {
+  font-size: 42px;
+  margin: 20px 0;
+}
+
+.hero-content p {
+  color: #64748b;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+.shop-button {
+  display: inline-block;
+  background: #2563eb;
+  color: white;
+  padding: 13px 28px;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.shop-button:hover {
+  background: #1d4ed8;
+}
+
+.hero-image {
+  font-size: 150px;
+}
+
+.section {
+  padding: 60px 8%;
+  text-align: center;
+}
+
+.section h2 {
+  font-size: 30px;
+  margin-bottom: 35px;
+}
+
+.category-list {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.category-card {
+  background: #eff6ff;
+  padding: 30px;
+  width: 200px;
+  border-radius: 10px;
+  font-size: 35px;
+}
+
+.category-card h3 {
+  font-size: 18px;
+  margin-top: 12px;
+}
+
+.product-image {
+  font-size: 65px;
+  background: #eff6ff;
+  padding: 25px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.product-card {
+  background: white;
+  padding: 20px;
+  width: 250px;
+  border-radius: 10px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+.product-card p {
+  color: #64748b;
+  margin: 10px 0;
+}
+
+.product-card h3 {
+  margin: 10px 0;
+}
+
+.product-card h4 {
+  color: #2563eb;
+  margin-bottom: 15px;
+}
+
+.product-card a {
+  color: #2563eb;
+  text-decoration: none;
+}
+
+.benefits {
+  background: #f1f5f9;
+}
+
+.benefits .category-list > div {
+  padding: 20px;
+  flex: 1;
+  min-width: 180px;
+}
+
+.benefits p {
+  margin-top: 12px;
+  color: #64748b;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 50px 6%;
+  }
+
+  .hero-content h1 {
+    font-size: 30px;
+  }
+
+  .hero-image {
+    font-size: 100px;
+    margin-top: 30px;
+  }
+
+  .section {
+    padding: 40px 5%;
+  }
+}

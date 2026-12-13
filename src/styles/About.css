@@ -1,0 +1,45 @@
+
+.about-hero {
+  background: #eff6ff;
+  padding: 70px 8%;
+  text-align: center;
+}
+
+.about-hero h1 {
+  font-size: 38px;
+  margin-bottom: 15px;
+}
+
+.about-hero p {
+  color: #64748b;
+}
+
+.about-content {
+  padding: 50px 10%;
+  text-align: center;
+}
+
+.about-content h2 {
+  margin: 25px 0 15px;
+}
+
+.about-content p {
+  color: #64748b;
+  line-height: 1.8;
+}
+
+.about-benefits {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.about-benefits div {
+  background: #eff6ff;
+  padding: 25px;
+  border-radius: 10px;
+  flex: 1;
+  min-width: 200px;
+}
