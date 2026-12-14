@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://techstore-vercel-green.vercel.app/sitemap.xml
