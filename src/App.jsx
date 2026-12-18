@@ -1,8 +1,8 @@
-
 import { Routes, Route } from "react-router-dom";
 
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
+import ChatWidget from "./components/ChatWidget";
 
 import Home from "./pages/Home";
 import About from "./pages/About";
@@ -25,10 +25,11 @@ function App() {
         <Route path="/contact" element={<Contact />} />
       </Routes>
 
+      <ChatWidget />
+
       <Footer />
     </>
   );
 }
 
 export default App;
-
