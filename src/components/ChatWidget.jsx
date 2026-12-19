@@ -31,7 +31,7 @@ function ChatWidget() {
 
         try {
             const response = await fetch(
-                "http://localhost:8081/api/chat",
+                "https://techstore-ai-backend.onrender.com/api/chat",
                 {
                     method: "POST",
                     headers: {
